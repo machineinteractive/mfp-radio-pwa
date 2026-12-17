@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.3]
+
+## Changed 2026-12-17
+
+- Update Node package.json
+
 ## [1.3.2]
 
 ## Changed 2026-12-17
