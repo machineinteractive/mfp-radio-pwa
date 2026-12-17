@@ -565,7 +565,7 @@ footer {
   :root {
 
     --header-padding: var(--size-8);
-    --header-height: var(--size-32);
+    --header-height: var(--size-48);
     --header-button-size: var(--size-16);
 
     --button-size-small: var(--size-32);

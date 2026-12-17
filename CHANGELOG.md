@@ -1,5 +1,35 @@
 # Changelog
 
+## [1.3.1]
+
+## Changed
+
+- Updated header height for small width devices
+
+## [1.3.0]
+
+## Changed
+
+- Renamed project to \_mfp_radio\_ and updated project code and assets accordingly
+
+## [1.2.13] - 2026-12-11
+
+## Fixed
+
+- Fixed error in episode tracklist parser regex
+
+## [1.2.12] - 2026-12-11
+
+### Changed
+
+- Refactor mfp-fetch-and-build script, simplify episode parsing
+
+## [1.2.11] - 2026-11-22
+
+### Changed
+
+- Update mfp-fetch-and-build scrapping logic
+
 ## [1.2.10] - 2026-05-19
 
 ### Added
@@ -11,7 +41,6 @@
 ### Changed
 
 - Adjust media query breakpoints
-
 
 ## [1.2.8] - 2026-01-31
 
@@ -33,14 +62,12 @@
 
 - Removed icon fonts
 
-
 ## [1.2.6] - 2026-01-24
 
 ### Changed
 
 - Adjusted player button layout
 - Update screenshot
-
 
 ## [1.2.5] - 2026-01-24
 
@@ -65,7 +92,6 @@
 ### Removed
 
 - Removed Fullscreen player
-
 
 ## [1.2.3] - 2026-01-17
 
