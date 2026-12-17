@@ -1,12 +1,18 @@
 # Changelog
 
-## [1.3.1]
+## [1.3.2]
+
+## Changed 2026-12-17
+
+- Update README
+
+## [1.3.1] 2026-12-17
 
 ## Changed
 
 - Updated header height for small width devices
 
-## [1.3.0]
+## [1.3.0] 2026-12-17
 
 ## Changed
 
