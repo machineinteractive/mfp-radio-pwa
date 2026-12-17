@@ -1,10 +1,10 @@
-# mfp;
+# \_mfp-radio\_
 
-![mfp;](public/screenshot.png)
+![_mfp-radio_](public/screenshot.png)
 
 ## About
 
-mfp; is a PWA remix of [musicforprogramming.net](https://musicforprogramming.net).
+\_mfp-radio\_ is a PWA remix of [musicforprogramming.net](https://musicforprogramming.net).
 
 All the episode data comes from the [musicforprogramming.net RSS feed](https://musicforprogramming.net/rss.xml).
 

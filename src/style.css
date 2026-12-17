@@ -31,7 +31,7 @@
   --size-96: 96px;
 
   --header-padding: var(--size-16);
-  --header-height: var(--size-48);
+  --header-height: var(--size-56);
 
   --episode-a-min-height: var(--size-96);
   --playlist-a-min-height: var(--size-48);

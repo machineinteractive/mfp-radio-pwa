@@ -1,6 +1,6 @@
 {
-  "name": "mfp;",
-  "short_name": "mfp;",
+  "name": "_mfp-radio_",
+  "short_name": "_mfp-radio_",
   "start_url": "/",
   "display": "standalone",
   "description": "A PWA remix of musicforprogramming.net",
