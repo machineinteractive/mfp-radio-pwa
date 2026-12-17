@@ -1,24 +1,30 @@
 # Changelog
 
-## [1.3.3]
+## [1.3.4] - 2026-12-17
 
-## Changed 2026-12-17
+## Changed
+
+- Update CHANGELOG
+
+## [1.3.3] - 2026-12-17
+
+## Changed
 
 - Update Node package.json
 
-## [1.3.2]
+## [1.3.2] - 2026-12-17
 
-## Changed 2026-12-17
+## Changed
 
 - Update README
 
-## [1.3.1] 2026-12-17
+## [1.3.1] - 2026-12-17
 
 ## Changed
 
 - Updated header height for small width devices
 
-## [1.3.0] 2026-12-17
+## [1.3.0] - 2026-12-17
 
 ## Changed
 
