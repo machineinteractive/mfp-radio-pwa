@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.7] - 2026-12-17
+
+## Changed
+
+- Update app icon
+
 ## [1.3.6] - 2026-12-17
 
 ## Changed
