@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.8] - 2026-12-18
+
+## Changed
+
+- Update app manifest
+
 ## [1.3.7] - 2026-12-17
 
 ## Changed
