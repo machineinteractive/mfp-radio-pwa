@@ -39,7 +39,7 @@ pip install -r requirements.txt
 ### 2. Install Node dependencies
 
 ```bash
-cd /path/to/mfp-app
+cd /path/to/mfp-radio-pwa
 npm install
 ```
 
@@ -50,7 +50,7 @@ soruce .venv/bin/activate
 npm run dev
 ```
 
-## Fetch latest musicforprogramming episodes and rebuild the index.html and episodes.json
+## Fetch latest musicforprogramming.net episodes and rebuild the index.html and episodes.json
 
 ```bash
 npm run mfp-fetch-and-build
@@ -59,13 +59,23 @@ npm run mfp-fetch-and-build
 ## Rebuild PWA assets
 
 ```bash
-magick -background none favicon.svg -define icon:auto-resize=48,32,16 favicon.ico
+
 ```
 
 ```bash
 # build icons
 npm run icons
-# build iOS splashscreens
+
+# apple-touch-180
+cd /path/to/mfp-radio-pwa/public/
+cp assets/apple-icon-180.png apple-touch-icon-180x180.png
+
+# build favicons using ImageMagick
+cd /path/to/mfp-radio-pwa/public/
+magick -background none favicon.svg -define icon:auto-resize=48,32,16 favicon.ico
+
+
+# build iOS splash screens
 npm run splash
 ```
 

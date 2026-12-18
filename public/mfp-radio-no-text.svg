@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1024"
+   height="1024"
+   viewBox="0 0 1024 1024"
+   id="mfp-radio-icon"
+   version="1.1"
+   sodipodi:docname="mfp-radio-no-text.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview9"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="1.1298828"
+     inkscape:cx="511.11496"
+     inkscape:cy="511.11496"
+     inkscape:window-width="2560"
+     inkscape:window-height="1366"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="mfp-radio-icon" />
+  <defs
+     id="defs1" />
+  <g
+     id="layer-background">
+    <rect
+       id="bg-rect"
+       x="0"
+       y="0"
+       width="1024"
+       height="1024"
+       fill="#040d06" />
+  </g>
+  <g
+     id="g1"
+     transform="translate(0,116.23514)">
+    <g
+       id="layer-waves"
+       filter="url(#neon-glow)"
+       fill="none"
+       stroke="#28ff6a"
+       stroke-width="22"
+       stroke-linecap="butt">
+      <path
+         id="wave-left-1"
+         d="m 398.6,180.9 a 148,148 0 0 0 0,190.2" />
+      <path
+         id="wave-left-2"
+         d="m 349.6,139.7 a 212,212 0 0 0 0,272.6" />
+      <path
+         id="wave-left-3"
+         d="m 300.6,98.6 a 276,276 0 0 0 0,354.8" />
+      <path
+         id="wave-right-1"
+         d="m 625.4,180.9 a 148,148 0 0 1 0,190.2" />
+      <path
+         id="wave-right-2"
+         d="m 674.4,139.7 a 212,212 0 0 1 0,272.6" />
+      <path
+         id="wave-right-3"
+         d="m 723.4,98.6 a 276,276 0 0 1 0,354.8" />
+    </g>
+    <g
+       id="layer-tower"
+       filter="url(#neon-glow)">
+      <rect
+         id="node-left"
+         x="408"
+         y="244"
+         width="48"
+         height="64"
+         rx="6"
+         ry="6"
+         fill="#28ff6a" />
+      <rect
+         id="node-right"
+         x="568"
+         y="244"
+         width="48"
+         height="64"
+         rx="6"
+         ry="6"
+         fill="#28ff6a" />
+      <circle
+         id="node-center"
+         cx="512"
+         cy="276"
+         r="32"
+         fill="#28ff6a" />
+      <path
+         id="tower-legs"
+         d="M 382,690 512,286 642,690"
+         fill="none"
+         stroke="#28ff6a"
+         stroke-width="20"
+         stroke-linejoin="round"
+         stroke-linecap="round" />
+      <g
+         id="tower-lattice"
+         fill="none"
+         stroke="#28ff6a"
+         stroke-width="14"
+         stroke-linecap="round"
+         stroke-linejoin="round">
+        <line
+           x1="479"
+           y1="390"
+           x2="573"
+           y2="475"
+           id="line4" />
+        <line
+           x1="545"
+           y1="390"
+           x2="451"
+           y2="475"
+           id="line5" />
+        <line
+           x1="451"
+           y1="475"
+           x2="605"
+           y2="575"
+           id="line6" />
+        <line
+           x1="573"
+           y1="475"
+           x2="419"
+           y2="575"
+           id="line7" />
+        <line
+           x1="419"
+           y1="575"
+           x2="642"
+           y2="690"
+           id="line8" />
+        <line
+           x1="605"
+           y1="575"
+           x2="382"
+           y2="690"
+           id="line9" />
+      </g>
+    </g>
+  </g>
+</svg>
