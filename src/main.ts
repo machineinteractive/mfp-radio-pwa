@@ -302,7 +302,7 @@ document.addEventListener('click', (e: MouseEvent) => {
         artist: "musicforprogramming.net",
         album: miniTitleText,
         artwork: [
-          { src: "mfp.png" },
+          { src: "mfp-radio.png" },
         ]
       })
     }

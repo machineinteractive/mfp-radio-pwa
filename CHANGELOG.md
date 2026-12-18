@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.5] - 2026-12-17
+
+## Changed
+
+- Update app icon and splash
+
 ## [1.3.4] - 2026-12-17
 
 ## Changed

@@ -59,6 +59,10 @@ npm run mfp-fetch-and-build
 ## Rebuild PWA assets
 
 ```bash
+magick -background none favicon.svg -define icon:auto-resize=48,32,16 favicon.ico
+```
+
+```bash
 # build icons
 npm run icons
 # build iOS splashscreens

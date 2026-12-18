@@ -1,23 +1,18 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-
 <svg
-   width="512"
-   height="512"
-   viewBox="80 80 360 360"
+   width="1024"
+   height="1024"
+   viewBox="0 0 1024 1024"
+   id="mfp-radio-icon"
    version="1.1"
-   id="svg1"
    sodipodi:docname="mfp-radio.svg"
-   inkscape:export-filename="mfp.png"
-   inkscape:export-xdpi="96"
-   inkscape:export-ydpi="96"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <sodipodi:namedview
-     id="namedview1"
+     id="namedview9"
      pagecolor="#505050"
      bordercolor="#ffffff"
      borderopacity="1"
@@ -25,53 +20,145 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="1"
      inkscape:deskcolor="#505050"
-     showgrid="true"
-     inkscape:zoom="1.4142136"
-     inkscape:cx="305.11657"
-     inkscape:cy="196.22213"
+     inkscape:zoom="1.1298828"
+     inkscape:cx="512"
+     inkscape:cy="512"
      inkscape:window-width="2560"
      inkscape:window-height="1366"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer1">
-    <inkscape:grid
-       id="grid1"
-       units="px"
-       originx="31.936216"
-       originy="-81.920143"
-       spacingx="1"
-       spacingy="1"
-       empcolor="#0099e5"
-       empopacity="0.30196078"
-       color="#0099e5"
-       opacity="0.14901961"
-       empspacing="5"
-       enabled="true"
-       visible="true" />
-  </sodipodi:namedview>
+     inkscape:current-layer="mfp-radio-icon" />
   <defs
      id="defs1" />
   <g
-     id="layer1"
-     transform="translate(-44.590179,-189.5921)">
+     id="layer-background">
     <rect
-       style="fill:#000000;fill-opacity:1;stroke-width:1.33333"
-       id="rect1"
-       width="530.66663"
-       height="520"
-       x="35.256866"
-       y="185.5921" />
+       id="bg-rect"
+       x="0"
+       y="0"
+       width="1024"
+       height="1024"
+       fill="#040d06" />
+  </g>
+  <g
+     id="layer-waves"
+     filter="url(#neon-glow)"
+     fill="none"
+     stroke="#28ff6a"
+     stroke-width="22"
+     stroke-linecap="butt">
+    <path
+       id="wave-left-1"
+       d="M 398.6,180.9 A 148,148 0 0 0 398.6,371.1" />
+    <path
+       id="wave-left-2"
+       d="M 349.6,139.7 A 212,212 0 0 0 349.6,412.3" />
+    <path
+       id="wave-left-3"
+       d="M 300.6,98.6 A 276,276 0 0 0 300.6,453.4" />
+    <path
+       id="wave-right-1"
+       d="M 625.4,180.9 A 148,148 0 0 1 625.4,371.1" />
+    <path
+       id="wave-right-2"
+       d="M 674.4,139.7 A 212,212 0 0 1 674.4,412.3" />
+    <path
+       id="wave-right-3"
+       d="M 723.4,98.6 A 276,276 0 0 1 723.4,453.4" />
+  </g>
+  <g
+     id="layer-tower"
+     filter="url(#neon-glow)">
+    <rect
+       id="node-left"
+       x="408"
+       y="244"
+       width="48"
+       height="64"
+       rx="6"
+       ry="6"
+       fill="#28ff6a" />
+    <rect
+       id="node-right"
+       x="568"
+       y="244"
+       width="48"
+       height="64"
+       rx="6"
+       ry="6"
+       fill="#28ff6a" />
+    <circle
+       id="node-center"
+       cx="512"
+       cy="276"
+       r="32"
+       fill="#28ff6a" />
+    <path
+       id="tower-legs"
+       d="M 382,690 L 512,286 L 642,690"
+       fill="none"
+       stroke="#28ff6a"
+       stroke-width="20"
+       stroke-linejoin="round"
+       stroke-linecap="round" />
+    <g
+       id="tower-lattice"
+       fill="none"
+       stroke="#28ff6a"
+       stroke-width="14"
+       stroke-linecap="round"
+       stroke-linejoin="round">
+      <line
+         x1="479"
+         y1="390"
+         x2="573"
+         y2="475"
+         id="line4" />
+      <line
+         x1="545"
+         y1="390"
+         x2="451"
+         y2="475"
+         id="line5" />
+      <line
+         x1="451"
+         y1="475"
+         x2="605"
+         y2="575"
+         id="line6" />
+      <line
+         x1="573"
+         y1="475"
+         x2="419"
+         y2="575"
+         id="line7" />
+      <line
+         x1="419"
+         y1="575"
+         x2="642"
+         y2="690"
+         id="line8" />
+      <line
+         x1="605"
+         y1="575"
+         x2="382"
+         y2="690"
+         id="line9" />
+    </g>
+  </g>
+  <g
+     id="layer-text"
+     filter="url(#neon-glow)">
     <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:52.5px;font-family:'IBM Plex Mono';-inkscape-font-specification:'IBM Plex Mono, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#00ff00"
-       x="131.34007"
-       y="464.05582"
-       id="text1"><tspan
-         sodipodi:role="line"
-         id="tspan1"
-         x="131.34007"
-         y="464.05582"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:52.5px;font-family:'IBM Plex Mono';-inkscape-font-specification:'IBM Plex Mono, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#1beb9e;fill-opacity:1">_mfp-radio_</tspan></text>
+       id="brand-text"
+       x="512"
+       y="855"
+       text-anchor="middle"
+       font-family="'IBM Plex Mono', monospace"
+       font-weight="700"
+       font-size="112"
+       letter-spacing="2"
+       fill="#28ff6a">_mfp-radio_</text>
   </g>
 </svg>
