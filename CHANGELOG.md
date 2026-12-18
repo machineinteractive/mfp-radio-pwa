@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.10] - 2026-12-18
+
+## Changed
+
+- Update Open Graph image url
+- Misc clean up
+
 ## [1.3.9] - 2026-12-18
 
 ## Changed

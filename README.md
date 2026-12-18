@@ -30,7 +30,7 @@ The PWA can be found here:
 ### 1. Create Python virtual environment and install Python dependencies
 
 ```bash
-cd /path/to/mfp-app
+cd /path/to/mfp-radio-pwa
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
