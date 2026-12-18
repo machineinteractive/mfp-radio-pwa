@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.9] - 2026-12-18
+
+## Changed
+
+- Update app icon
+- Update dev dependencies
+
 ## [1.3.8] - 2026-12-18
 
 ## Changed
