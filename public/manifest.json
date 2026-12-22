@@ -21,13 +21,13 @@
       "purpose": "maskable"
     },
     {
-      "src": "/assets/icons-text/manifest-icon-512.maskable.png",
+      "src": "/assets/manifest-icon-512.maskable.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/assets/icons-text/manifest-icon-512.maskable.png",
+      "src": "/assets/manifest-icon-512.maskable.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
